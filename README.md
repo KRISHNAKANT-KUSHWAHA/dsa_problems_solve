@@ -1,1 +1,16 @@
 # dsa_problems_solve
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/KRISHNAKANT-KUSHWAHA/dsa_problems_solve/tree/master/2295-replace-elements-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/KRISHNAKANT-KUSHWAHA/dsa_problems_solve/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/KRISHNAKANT-KUSHWAHA/dsa_problems_solve/tree/master/2295-replace-elements-in-an-array) |
+<!---LeetCode Topics End-->
